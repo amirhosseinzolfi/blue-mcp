@@ -1,0 +1,24 @@
+# Bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.venv/
+.env
+.env.local
+.env.*
+!.env.example
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.dmypy.json
+
+# Editors
+.vscode/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
